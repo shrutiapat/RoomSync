@@ -1,0 +1,14 @@
+{
+  "name": "roomsync",
+  "version": "1.0.0",
+  "description": "Real-time collaboration platform with chat, whiteboard, and coding",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run start:dev",
+    "dev:frontend": "cd frontend && npm start",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
